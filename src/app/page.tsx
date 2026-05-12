@@ -49,7 +49,7 @@ export default function LandingPage() {
         { text: "Reservar mesa", href: "#contact" },
         { text: "Ver nuestra carta", href: "#features" }
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg?_wi=1"
       showBlur={true}
       avatars={[
         { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg", alt: "Ambiente" },
@@ -81,22 +81,22 @@ export default function LandingPage() {
         {
           title: "Pa amb tomàquet",          description: "El auténtico sabor catalán, preparado con tomates de huerta local y pan de leña.",          icon: Utensils,
           mediaItems: [
-            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg" },
+            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg?_wi=1" },
             { imageSrc: "http://img.b2bpic.net/free-photo/salsa-topped-with-cheese-cilantro_23-2148181598.jpg" }
           ]
         },
         {
           title: "Fondues selectas",          description: "Una experiencia compartida única, ideal para noches acogedoras entre amigos.",          icon: Flame,
           mediaItems: [
-            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg" },
+            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg?_wi=2" },
             { imageSrc: "http://img.b2bpic.net/free-photo/toast-dipped-melted-cheese-bowl_23-2149342886.jpg" }
           ]
         },
         {
           title: "Embutidos artesanales",          description: "Selección premium de embutidos de la Garrotxa, curados con paciencia y tradición.",          icon: ShoppingBag,
           mediaItems: [
-            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg" },
-            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg" }
+            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg?_wi=1" },
+            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg?_wi=1" }
           ]
         }
       ]}
@@ -112,11 +112,11 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={true}
       products={[
-        { id: "1", name: "Terraza acogedora", price: "Girona", variant: "Ambiente", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg" },
-        { id: "2", name: "Salón Tradicional", price: "Histórico", variant: "Interior", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg" },
-        { id: "3", name: "Alta Cocina", price: "Catalana", variant: "Platos", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg" },
-        { id: "4", name: "Rincón de fondues", price: "Especial", variant: "Platos", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-g7fcbckd.jpg" },
-        { id: "5", name: "Noches mágicas", price: "Bar", variant: "Ambiente", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg" },
+        { id: "1", name: "Terraza acogedora", price: "Girona", variant: "Ambiente", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg?_wi=3" },
+        { id: "2", name: "Salón Tradicional", price: "Histórico", variant: "Interior", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg?_wi=2" },
+        { id: "3", name: "Alta Cocina", price: "Catalana", variant: "Platos", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg?_wi=2" },
+        { id: "4", name: "Rincón de fondues", price: "Especial", variant: "Platos", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-g7fcbckd.jpg?_wi=1" },
+        { id: "5", name: "Noches mágicas", price: "Bar", variant: "Ambiente", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg?_wi=2" },
         { id: "6", name: "Detalles del chef", price: "Casero", variant: "Platos", imageSrc: "http://img.b2bpic.net/free-photo/chicken-leg-served-with-mashed-potatoes-sour-cream_7502-7082.jpg" }
       ]}
       title="Un ambiente inolvidable"
@@ -130,11 +130,11 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Maria Font", role: "Cliente local", company: "Olot", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg" },
-        { id: "2", name: "Jordi Soler", role: "Visitante", company: "Girona", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg" },
-        { id: "3", name: "Elena Roca", role: "Turista", company: "Barcelona", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg" },
-        { id: "4", name: "Pau Mas", role: "Cliente habitual", company: "Olot", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-g7fcbckd.jpg" },
-        { id: "5", name: "Núria Vidal", role: "Cliente", company: "Girona", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg" }
+        { id: "1", name: "Maria Font", role: "Cliente local", company: "Olot", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg?_wi=4" },
+        { id: "2", name: "Jordi Soler", role: "Visitante", company: "Girona", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg?_wi=3" },
+        { id: "3", name: "Elena Roca", role: "Turista", company: "Barcelona", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg?_wi=3" },
+        { id: "4", name: "Pau Mas", role: "Cliente habitual", company: "Olot", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-g7fcbckd.jpg?_wi=2" },
+        { id: "5", name: "Núria Vidal", role: "Cliente", company: "Girona", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg?_wi=3" }
       ]}
       kpiItems={[
         { value: "4.8", label: "Valoración" },
