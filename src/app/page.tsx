@@ -49,13 +49,13 @@ export default function LandingPage() {
         { text: "Reservar mesa", href: "#contact" },
         { text: "Ver nuestra carta", href: "#features" }
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg?_wi=1"
+      imageSrc="http://img.b2bpic.net/free-photo/restaurant-room-with-guns-wall_140725-6307.jpg"
       showBlur={true}
       avatars={[
-        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg", alt: "Ambiente" },
-        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg", alt: "Detalle" },
-        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-g7fcbckd.jpg", alt: "Cocina" },
-        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg", alt: "Restaurante" },
+        { src: "http://img.b2bpic.net/free-photo/rustic-deck-with-patio-furniture-vegetation_23-2150698464.jpg", alt: "Rustic deck" },
+        { src: "http://img.b2bpic.net/free-photo/delicious-indian-dosa-assortment_23-2149086041.jpg", alt: "Dosa selection" },
+        { src: "http://img.b2bpic.net/free-photo/two-storey-restaurant-hall-with-cream-walls_140725-2682.jpg", alt: "Restaurant hall" },
+        { src: "http://img.b2bpic.net/free-photo/cafe-with-burning-candles-tables_140725-7784.jpg", alt: "Candlelit table" },
         { src: "http://img.b2bpic.net/free-photo/people-meeting-family-reunion_23-2149153758.jpg", alt: "Family reunion" }
       ]}
       avatarText="Más de 600 clientes satisfechos este mes"
@@ -67,7 +67,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       heading={[
         { type: "text", content: "Tradición familiar con alma" },
-        { type: "image", src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-g7fcbckd.jpg", alt: "Restaurante Historia" }
+        { type: "image", src: "http://img.b2bpic.net/free-photo/medium-shot-smiley-women-toasting_23-2148681877.jpg", alt: "Restaurante Historia" }
       ]}
     />
   </div>
@@ -81,22 +81,22 @@ export default function LandingPage() {
         {
           title: "Pa amb tomàquet",          description: "El auténtico sabor catalán, preparado con tomates de huerta local y pan de leña.",          icon: Utensils,
           mediaItems: [
-            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg?_wi=1" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/tasty-hummus-plate-still-life-flat-lay_23-2149595645.jpg" },
             { imageSrc: "http://img.b2bpic.net/free-photo/salsa-topped-with-cheese-cilantro_23-2148181598.jpg" }
           ]
         },
         {
           title: "Fondues selectas",          description: "Una experiencia compartida única, ideal para noches acogedoras entre amigos.",          icon: Flame,
           mediaItems: [
-            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg?_wi=2" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/close-up-melted-cheese-recipe_23-2149286847.jpg" },
             { imageSrc: "http://img.b2bpic.net/free-photo/toast-dipped-melted-cheese-bowl_23-2149342886.jpg" }
           ]
         },
         {
           title: "Embutidos artesanales",          description: "Selección premium de embutidos de la Garrotxa, curados con paciencia y tradición.",          icon: ShoppingBag,
           mediaItems: [
-            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg?_wi=1" },
-            { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg?_wi=1" }
+            { imageSrc: "http://img.b2bpic.net/free-photo/sandwich-with-sundried-tomato-tasty-snack-concept_185193-109444.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/meat-plate-with-olives-tomatoes_141793-1212.jpg" }
           ]
         }
       ]}
@@ -112,11 +112,11 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={true}
       products={[
-        { id: "1", name: "Terraza acogedora", price: "Girona", variant: "Ambiente", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg?_wi=3" },
-        { id: "2", name: "Salón Tradicional", price: "Histórico", variant: "Interior", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg?_wi=2" },
-        { id: "3", name: "Alta Cocina", price: "Catalana", variant: "Platos", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg?_wi=2" },
-        { id: "4", name: "Rincón de fondues", price: "Especial", variant: "Platos", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-g7fcbckd.jpg?_wi=1" },
-        { id: "5", name: "Noches mágicas", price: "Bar", variant: "Ambiente", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg?_wi=2" },
+        { id: "1", name: "Terraza acogedora", price: "Girona", variant: "Ambiente", imageSrc: "http://img.b2bpic.net/free-photo/chair-table-terrace-restaurant-with-sea-view_1339-7117.jpg" },
+        { id: "2", name: "Salón Tradicional", price: "Histórico", variant: "Interior", imageSrc: "http://img.b2bpic.net/free-photo/cozy-lively-home-interior-design_23-2151118888.jpg" },
+        { id: "3", name: "Alta Cocina", price: "Catalana", variant: "Platos", imageSrc: "http://img.b2bpic.net/free-photo/fish-head-with-sliced-vegetables_1304-4033.jpg" },
+        { id: "4", name: "Rincón de fondues", price: "Especial", variant: "Platos", imageSrc: "http://img.b2bpic.net/free-photo/modern-interior-empty-wooden-chairs_1203-4495.jpg" },
+        { id: "5", name: "Noches mágicas", price: "Bar", variant: "Ambiente", imageSrc: "http://img.b2bpic.net/free-photo/tables-chairs-arranged-empty-coffee-shop_107420-96463.jpg" },
         { id: "6", name: "Detalles del chef", price: "Casero", variant: "Platos", imageSrc: "http://img.b2bpic.net/free-photo/chicken-leg-served-with-mashed-potatoes-sour-cream_7502-7082.jpg" }
       ]}
       title="Un ambiente inolvidable"
@@ -130,11 +130,11 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Maria Font", role: "Cliente local", company: "Olot", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793081-o5ok56x0.jpg?_wi=4" },
-        { id: "2", name: "Jordi Soler", role: "Visitante", company: "Girona", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-tvjr1axz.jpg?_wi=3" },
-        { id: "3", name: "Elena Roca", role: "Turista", company: "Barcelona", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-4vvu61jr.jpg?_wi=3" },
-        { id: "4", name: "Pau Mas", role: "Cliente habitual", company: "Olot", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-g7fcbckd.jpg?_wi=2" },
-        { id: "5", name: "Núria Vidal", role: "Cliente", company: "Girona", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DdDl6nYpkKKP50NVC8dioVdpqB/uploaded-1778603793082-866rpge3.jpg?_wi=3" }
+        { id: "1", name: "Maria Font", role: "Cliente local", company: "Olot", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-rich-woman-table_23-2149684353.jpg" },
+        { id: "2", name: "Jordi Soler", role: "Visitante", company: "Girona", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/stylish-smiling-woman-colorful-outfit-retro-vintage-50-s-cafe-dancing-drinking-milk-shake-cocktail-blue-skirt-red-shirt-wearing-sunglasses-having-fun-cheerful-mood_285396-10399.jpg" },
+        { id: "3", name: "Elena Roca", role: "Turista", company: "Barcelona", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/man-woman-eating-restaurant_23-2148395386.jpg" },
+        { id: "4", name: "Pau Mas", role: "Cliente habitual", company: "Olot", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/happy-business-woman-white-shirt_23-2148095748.jpg" },
+        { id: "5", name: "Núria Vidal", role: "Cliente", company: "Girona", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/group-friends-dining-out_23-2149187240.jpg" }
       ]}
       kpiItems={[
         { value: "4.8", label: "Valoración" },
