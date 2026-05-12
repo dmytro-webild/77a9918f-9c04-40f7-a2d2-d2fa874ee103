@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "#features",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/restaurant-room-with-guns-wall_140725-6307.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/restaurant-room-with-guns-wall_140725-6307.jpg?_wi=1"
       showBlur={true}
       avatars={[
         {
@@ -133,7 +133,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/salsa-topped-with-cheese-cilantro_23-2148181598.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/restaurant-room-with-guns-wall_140725-6307.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/restaurant-room-with-guns-wall_140725-6307.jpg?_wi=2",
           imageAlt: "traditional catalan pa amb tomàquet",
         },
         {
@@ -163,7 +163,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/meat-plate-with-olives-tomatoes_141793-1212.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/chair-table-terrace-restaurant-with-sea-view_1339-7117.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chair-table-terrace-restaurant-with-sea-view_1339-7117.jpg?_wi=1",
           imageAlt: "traditional catalan pa amb tomàquet",
         },
       ]}
@@ -184,7 +184,7 @@ export default function LandingPage() {
           name: "Terraza acogedora",
           price: "Girona",
           variant: "Ambiente",
-          imageSrc: "http://img.b2bpic.net/free-photo/chair-table-terrace-restaurant-with-sea-view_1339-7117.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/chair-table-terrace-restaurant-with-sea-view_1339-7117.jpg?_wi=2",
         },
         {
           id: "2",
